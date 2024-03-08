@@ -1,0 +1,2 @@
+curl https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9781617295263/files/|jq -r '.results|.[]|.url'
+"/System/Library/Automator/Combine PDF Pages.action/Contents/MacOS/join" -o PATH/TO/YOUR/MERGED/FILE.pdf /PATH/TO/ORIGINAL/1.pdf /PATH/TO/ANOTHER/2.pdf /PATH/TO/A/WHOLE/DIR/*.pdf
